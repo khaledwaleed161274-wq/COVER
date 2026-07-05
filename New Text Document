@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خمسات - غلاف الخدمة</title>
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --accent-html: #ef4444;
+            --accent-css: #3b82f6;
+            --accent-success: #10b981;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0f19;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        /* الأبعاد المثالية لخدمات خمسات (800x470) */
+        .khamsat-cover {
+            width: 800px;
+            height: 470px;
+            background: linear-gradient(135deg, var(--bg-dark) 0%, #1e1b4b 100%);
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 3rem;
+            border: 4px solid #312e81;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .badge-container {
+            display: flex;
+            gap: 0.75rem;
+        }
+        .badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: white;
+            letter-spacing: 0.05em;
+        }
+        .badge-html { background-color: var(--accent-html); }
+        .badge-css { background-color: var(--accent-css); }
+        .main-title {
+            color: var(--text-light);
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1.3;
+            margin-top: 1rem;
+            text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .main-title span {
+            color: var(--accent-success);
+        }
+        .features-list {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+        .features-list li {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .features-list li::before {
+            content: "✦";
+            color: var(--accent-success);
+            font-weight: bold;
+        }
+        .preview-window {
+            background-color: var(--card-bg);
+            border-radius: 8px 8px 0 0;
+            border: 1px solid #334155;
+            width: 90%;
+            height: 160px;
+            align-self: center;
+            position: absolute;
+            bottom: 0;
+            padding: 1rem;
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: #cdd6f4;
+            box-shadow: 0 -10px 25px -5px rgba(0,0,0,0.4);
+        }
+        .window-header {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.5rem;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .dot-r { background-color: #ef4444; }
+        .dot-y { background-color: #f59e0b; }
+        .dot-g { background-color: #10b981; }
+        .code-line { margin-bottom: 0.25rem; opacity: 0.85; }
+        .tag { color: #cba6f7; }
+        .attr { color: #89b4fa; }
+        .val { color: #a6e3a1; }
+    </style>
+</head>
+<body>
+
+    <div class="khamsat-cover">
+        <div class="header-section">
+            <div>
+                <div class="badge-container">
+                    <span class="badge badge-html">HTML5</span>
+                    <span class="badge badge-css">CSS3 Architecture</span>
+                </div>
+                <h1 class="main-title">حل مشاكل وتنسيق المواقع <span>بدقة احترافية</span></h1>
+                <ul class="features-list">
+                    <li>أكواد دلالية نظيفة وخالية من الأخطاء</li>
+                    <li>تنسيق متجاوب بالكامل مع كافة الشاشات</li>
+                    <li>تسليم سريع وتعديلات دقيقة جداً</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="preview-window">
+            <div class="window-header">
+                <div class="dot dot-r"></div>
+                <div class="dot dot-y"></div>
+                <div class="dot dot-g"></div>
+            </div>
+            <div class="code-line"><span class="tag">&lt;section</span> <span class="attr">id</span>=<span class="val">"perfect-layout"</span><span class="tag">&gt;</span></div>
+            <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="val">"clean-code-engine"</span><span class="tag">&gt;</span></div>
+            <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<!-- 100% Semantic Standards Respected --></div>
+            <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span></div>
+        </div>
+    </div>
+
+</body>
+</html>
